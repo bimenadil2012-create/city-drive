@@ -1,0 +1,17 @@
+{
+  "name": "شوارع المدينة — لعبة سيارات",
+  "short_name": "شوارع المدينة",
+  "description": "لعبة سيارات 3D تشتغل أوفلاين",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0f18",
+  "theme_color": "#0b0f18",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
